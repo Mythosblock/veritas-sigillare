@@ -1,0 +1,9 @@
+[package]
+name = "cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+crypto-primitives = { path = "../crypto-primitives" }
+clap = { version = "4.4", features = ["derive"] }
+hex = "0.4"

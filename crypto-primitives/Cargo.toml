@@ -1,0 +1,17 @@
+[package]
+name = "crypto-primitives"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "crypto_primitives"
+path = "src/lib.rs"
+
+[dependencies]
+pbkdf2 = "0.12"
+sha2 = "0.10"
+hmac = "0.12"
+k256 = { version = "0.13", features = ["ecdsa", "std"] }
+rand = "0.8"
+hex = "0.4"
+# remove any generic-array line
