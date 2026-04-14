@@ -12,6 +12,6 @@ pbkdf2 = "0.12"
 sha2 = "0.10"
 hmac = "0.12"
 k256 = { version = "0.13", features = ["ecdsa", "std"] }
-rand = "0.8"
+rand = "0.9"
 hex = "0.4"
 # remove any generic-array line
